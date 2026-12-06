@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:59:13.739434Z",
+  "generated_at": "2026-12-06T16:57:55.092191Z",
   "facilities": [
     {
       "id": "den",
@@ -132,7 +132,8 @@
         }
       ],
       "checked_at": "2026-12-06T07:59:14.693373Z",
-      "next_check_minutes": 15
+      "next_check_minutes": 15,
+      "data_error": "502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?ids=KDEN&format=json"
     },
     {
       "id": "iad",
@@ -150,51 +151,43 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 060752Z 05007KT 10SM SCT080 BKN200 13/09 A3013 RMK AO2 SLP200 T01330094 $",
-        "observed": "2026-12-06T08:00:00.000Z",
-        "wind_kt": 7.0,
-        "wind_mph": 8.1,
+        "raw": "METAR KIAD 061652Z 10006KT 10SM OVC018 12/08 A3013 RMK AO2 SLP204 T01220083 $",
+        "observed": "2026-12-06T17:00:00.000Z",
+        "wind_kt": 6.0,
+        "wind_mph": 6.9,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 55.9,
+        "temperature_f": 54.0,
         "visibility_sm": 10.0,
-        "flight_category": "VFR"
+        "flight_category": "MVFR"
       },
       "taf": {
-        "raw": "TAF KIAD 060544Z 0606/0712 02003KT P6SM BKN070 BKN250 FM061400 08005KT P6SM OVC015 FM061700 11007KT P6SM BKN009 OVC015 PROB30 0617/0623 3SM -DZ BR BKN005 FM062300 13009G17KT 5SM -RA BR OVC008 FM070200 15013G20KT 2SM RA BR OVC005 WS020/18040KT FM070700 19012G23KT P6SM BKN007 OVC012 FM071000 21012G23KT P6SM SCT035 OVC070",
-        "issued": "2026-12-06T05:44:00.000Z",
-        "valid_from": 1796536800,
-        "valid_to": 1796644800,
+        "raw": "TAF KIAD 061459Z 0615/0718 10006KT P6SM OVC025 FM061800 11007KT P6SM OVC009 PROB30 0618/0623 3SM -DZ BR OVC005 FM062300 13009G17KT 5SM -RA BR OVC008 FM070200 15013G21KT 3SM RA BR OVC005 WS020/18040KT FM070800 19012G23KT P6SM BKN007 OVC012 FM071200 22011G22KT P6SM SCT120 FM071500 29018G30KT P6SM BKN050",
+        "issued": "2026-12-06T14:59:00.000Z",
+        "valid_from": 1796569200,
+        "valid_to": 1796666400,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 23.0,
-        "peak_gust_24h_mph": 26.5,
+        "peak_gust_24h_kt": 28.0,
+        "peak_gust_24h_mph": 32.2,
         "precip_7d_in": 0.58,
         "snow_7d_in": 0.0
       },
       "forecast": [
         {
-          "name": "Overnight",
-          "temperature": 48,
-          "temperatureUnit": "F",
-          "shortForecast": "Cloudy",
-          "windSpeed": "5 mph",
-          "windDirection": "NE"
-        },
-        {
-          "name": "Sunday",
+          "name": "Today",
           "temperature": 57,
           "temperatureUnit": "F",
           "shortForecast": "Cloudy then Chance Light Rain",
-          "windSpeed": "3 to 10 mph",
+          "windSpeed": "7 to 10 mph",
           "windDirection": "E"
         },
         {
-          "name": "Sunday Night",
+          "name": "Tonight",
           "temperature": 56,
           "temperatureUnit": "F",
           "shortForecast": "Rain",
@@ -240,9 +233,17 @@
           "shortForecast": "Sunny",
           "windSpeed": "3 mph",
           "windDirection": "NW"
+        },
+        {
+          "name": "Wednesday Night",
+          "temperature": 30,
+          "temperatureUnit": "F",
+          "shortForecast": "Partly Cloudy then Slight Chance Light Rain",
+          "windSpeed": "1 mph",
+          "windDirection": "W"
         }
       ],
-      "checked_at": "2026-12-06T07:59:17.617447Z",
+      "checked_at": "2026-12-06T16:58:01.748095Z",
       "next_check_minutes": 30
     }
   ],
