@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:26:37.923157Z",
+  "generated_at": "2026-12-17T02:41:30.802149Z",
   "facilities": [
     {
       "id": "den",
@@ -28,10 +28,10 @@
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 162054Z 1621/1724 01014KT P6SM FEW100 FEW220 FM170100 14006KT P6SM SKC FM170400 18007KT P6SM SKC FM170800 19012KT P6SM FEW200 FM171800 27007KT P6SM SCT200 FM172000 01009KT P6SM FEW150 SCT200",
-        "issued": "2026-12-16T20:54:00.000Z",
-        "valid_from": 1797454800,
-        "valid_to": 1797552000,
+        "raw": "TAF KDEN 162329Z 1700/1806 05006KT P6SM FEW070 FM170100 11006KT P6SM FEW100 FEW220 FM170200 17008KT P6SM SKC FM170700 20009KT P6SM FEW200 FM171600 VRB06KT P6SM FEW220 FM172000 34008KT P6SM FEW200 SCT220 FM172200 03010KT P6SM FEW150 SCT200 FM180200 35012G25KT P6SM SCT100 TEMPO 1804/1806 35016G30KT BKN090",
+        "issued": "2026-12-16T23:29:00.000Z",
+        "valid_from": 1797465600,
+        "valid_to": 1797573600,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
@@ -44,14 +44,6 @@
         "snow_7d_in": 1.6
       },
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "temperature": 40,
-          "temperatureUnit": "F",
-          "shortForecast": "Sunny",
-          "windSpeed": "5 to 20 mph",
-          "windDirection": "NNE"
-        },
         {
           "name": "Tonight",
           "temperature": 23,
@@ -107,9 +99,17 @@
           "shortForecast": "Partly Cloudy",
           "windSpeed": "12 to 20 mph",
           "windDirection": "SW"
+        },
+        {
+          "name": "Sunday",
+          "temperature": 61,
+          "temperatureUnit": "F",
+          "shortForecast": "Partly Sunny",
+          "windSpeed": "15 to 20 mph",
+          "windDirection": "SSW"
         }
       ],
-      "checked_at": "2026-12-16T22:26:40.610461Z",
+      "checked_at": "2026-12-17T02:41:32.321216Z",
       "next_check_minutes": 30
     },
     {
@@ -146,10 +146,10 @@
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 162101Z 1621/1724 29017G30KT P6SM BKN060 FM162200 29013G22KT P6SM FEW060 FM170100 27007KT P6SM SKC FM171500 17008G15KT P6SM FEW100 SCT250",
-        "issued": "2026-12-16T21:01:00.000Z",
-        "valid_from": 1797454800,
-        "valid_to": 1797552000,
+        "raw": "TAF KIAD 162334Z 1700/1806 29012G20KT P6SM FEW060 FM170100 27007KT P6SM SKC FM170600 00000KT P6SM SKC FM171500 17008G16KT P6SM FEW100 SCT250 FM180000 18004KT P6SM SCT050 BKN080",
+        "issued": "2026-12-16T23:34:00.000Z",
+        "valid_from": 1797465600,
+        "valid_to": 1797573600,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
@@ -163,19 +163,11 @@
       },
       "forecast": [
         {
-          "name": "This Afternoon",
-          "temperature": 45,
-          "temperatureUnit": "F",
-          "shortForecast": "Sunny",
-          "windSpeed": "14 mph",
-          "windDirection": "W"
-        },
-        {
           "name": "Tonight",
           "temperature": 24,
           "temperatureUnit": "F",
           "shortForecast": "Clear",
-          "windSpeed": "0 to 12 mph",
+          "windSpeed": "0 to 9 mph",
           "windDirection": "SW"
         },
         {
@@ -225,9 +217,17 @@
           "shortForecast": "Partly Cloudy",
           "windSpeed": "2 mph",
           "windDirection": "NW"
+        },
+        {
+          "name": "Sunday",
+          "temperature": 49,
+          "temperatureUnit": "F",
+          "shortForecast": "Sunny",
+          "windSpeed": "2 to 8 mph",
+          "windDirection": "SW"
         }
       ],
-      "checked_at": "2026-12-16T22:26:45.262952Z",
+      "checked_at": "2026-12-17T02:41:35.272738Z",
       "next_check_minutes": 15
     }
   ],
