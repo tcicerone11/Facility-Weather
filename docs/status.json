@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:54:24.414417Z",
+  "generated_at": "2026-12-17T15:35:10.904386Z",
   "facilities": [
     {
       "id": "den",
@@ -17,21 +17,21 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 170753Z 20013KT 10SM CLR M03/M14 A3011 RMK AO2 SLP205 T10331144",
-        "observed": "2026-12-17T08:00:00.000Z",
-        "wind_kt": 13.0,
-        "wind_mph": 15.0,
+        "raw": "METAR KDEN 171453Z 21010KT 10SM FEW140 SCT220 M02/M14 A3006 RMK AO2 SLP208 T10171144 58006",
+        "observed": "2026-12-17T15:00:00.000Z",
+        "wind_kt": 10.0,
+        "wind_mph": 11.5,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 26.1,
+        "temperature_f": 28.9,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 170850Z 1709/1812 20009KT P6SM FEW200 FM171600 VRB06KT P6SM FEW220 FM172000 34008KT P6SM FEW200 SCT220 FM172200 02010KT P6SM FEW150 SCT200 FM180000 35015G25KT P6SM FEW090 SCT100 FM180400 34012KT P6SM SCT090 FM180700 VRB06KT P6SM FEW100 SCT200",
-        "issued": "2026-12-17T08:50:00.000Z",
-        "valid_from": 1797498000,
-        "valid_to": 1797595200,
+        "raw": "TAF KDEN 171453Z 1715/1818 21009KT P6SM FEW200 FM171800 VRB06KT P6SM FEW220 FM171900 01009KT P6SM FEW200 SCT220 FM172200 33011KT P6SM FEW090 SCT200 TEMPO 1801/1803 35015G25KT FM180500 32009KT P6SM SCT090 FM180800 VRB06KT P6SM FEW100 SCT200 FM181100 19007KT P6SM FEW200",
+        "issued": "2026-12-17T14:53:00.000Z",
+        "valid_from": 1797519600,
+        "valid_to": 1797616800,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
@@ -45,15 +45,7 @@
       },
       "forecast": [
         {
-          "name": "Tonight",
-          "temperature": 15,
-          "temperatureUnit": "F",
-          "shortForecast": "Clear",
-          "windSpeed": "8 mph",
-          "windDirection": "SSW"
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "temperature": 50,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Sunny",
@@ -61,7 +53,7 @@
           "windDirection": "WNW"
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "temperature": 22,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Clear",
@@ -107,9 +99,17 @@
           "shortForecast": "Mostly Sunny",
           "windSpeed": "13 to 17 mph",
           "windDirection": "SSW"
+        },
+        {
+          "name": "Sunday Night",
+          "temperature": 39,
+          "temperatureUnit": "F",
+          "shortForecast": "Mostly Cloudy",
+          "windSpeed": "16 to 23 mph",
+          "windDirection": "SSW"
         }
       ],
-      "checked_at": "2026-12-17T08:54:25.091822Z",
+      "checked_at": "2026-12-17T15:35:18.577673Z",
       "next_check_minutes": 30
     },
     {
@@ -128,21 +128,21 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 170752Z 00000KT 10SM CLR M03/M06 A3032 RMK AO2 SLP269 T10281061 $",
-        "observed": "2026-12-17T08:00:00.000Z",
-        "wind_kt": 0.0,
-        "wind_mph": 0.0,
+        "raw": "METAR KIAD 171452Z 17003KT 10SM FEW250 02/M04 A3032 RMK AO2 SLP269 T00221039 58002",
+        "observed": "2026-12-17T15:00:00.000Z",
+        "wind_kt": 3.0,
+        "wind_mph": 3.5,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 27.0,
+        "temperature_f": 36.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 170533Z 1706/1812 22004KT P6SM SKC FM170800 00000KT P6SM SKC FM171500 17008G16KT P6SM SKC FM172200 18004KT P6SM FEW250",
-        "issued": "2026-12-17T05:33:00.000Z",
-        "valid_from": 1797487200,
-        "valid_to": 1797595200,
+        "raw": "TAF KIAD 171450Z 1715/1818 18005KT P6SM FEW250 FM171700 17008G16KT P6SM SKC FM172200 18004KT P6SM FEW250 FM180800 VRB03KT P6SM SCT080 FM181500 28006KT P6SM FEW080",
+        "issued": "2026-12-17T14:50:00.000Z",
+        "valid_from": 1797519600,
+        "valid_to": 1797616800,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
@@ -156,23 +156,15 @@
       },
       "forecast": [
         {
-          "name": "Overnight",
-          "temperature": 24,
-          "temperatureUnit": "F",
-          "shortForecast": "Clear",
-          "windSpeed": "1 mph",
-          "windDirection": "SW"
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "temperature": 44,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "0 to 10 mph",
+          "windSpeed": "2 to 10 mph",
           "windDirection": "S"
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "temperature": 27,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy",
@@ -218,9 +210,17 @@
           "shortForecast": "Sunny",
           "windSpeed": "2 to 8 mph",
           "windDirection": "SW"
+        },
+        {
+          "name": "Sunday Night",
+          "temperature": 31,
+          "temperatureUnit": "F",
+          "shortForecast": "Mostly Clear",
+          "windSpeed": "3 to 7 mph",
+          "windDirection": "W"
         }
       ],
-      "checked_at": "2026-12-17T08:54:26.921937Z",
+      "checked_at": "2026-12-17T15:35:33.139655Z",
       "next_check_minutes": 30
     }
   ],
