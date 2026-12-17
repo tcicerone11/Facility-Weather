@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:56:32.761875Z",
+  "generated_at": "2026-12-17T23:25:09.177716Z",
   "facilities": [
     {
       "id": "den",
@@ -9,28 +9,35 @@
       "latitude": 39.8561,
       "longitude": -104.6737,
       "forecast_zone_name": "COZ040",
-      "status": "normal",
+      "status": "watch",
       "status_copy": {
-        "label": "NORMAL",
-        "summary": "No configured weather condition currently suggests an operational change.",
-        "action": "Continue normal operations and routine monitoring."
+        "label": "WATCH",
+        "summary": "Weather could affect operations if conditions develop as forecast.",
+        "action": "Monitor conditions and prepare staff, equipment, or outdoor operations."
       },
-      "reasons": [],
+      "reasons": [
+        {
+          "level": "watch",
+          "title": "Wind may affect operations",
+          "detail": "Observed or forecast gusts may reach about 39 mph (34 kt).",
+          "action": "Monitor wind conditions and prepare for outdoor restrictions if winds increase."
+        }
+      ],
       "metar": {
-        "raw": "METAR KDEN 171853Z 36011KT 10SM FEW150 BKN220 09/M11 A2999 RMK AO2 SLP157 T00891106",
-        "observed": "2026-12-17T19:00:00.000Z",
-        "wind_kt": 11.0,
-        "wind_mph": 12.7,
-        "gust_kt": null,
-        "gust_mph": null,
-        "temperature_f": 48.0,
+        "raw": "METAR KDEN 172253Z 32023G34KT 10SM FEW110 SCT150 BKN200 08/M18 A3000 RMK AO2 PK WND 33037/2225 SLP165 T00781178",
+        "observed": "2026-12-17T23:00:00.000Z",
+        "wind_kt": 23.0,
+        "wind_mph": 26.5,
+        "gust_kt": 34.0,
+        "gust_mph": 39.1,
+        "temperature_f": 46.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 171901Z 1719/1824 01011KT P6SM FEW100 SCT200 FM172300 33015G25KT P6SM FEW100 SCT200 FM180300 32009KT P6SM SCT100 FM180800 VRB06KT P6SM FEW100 SCT200 FM181100 19007KT P6SM FEW200 FM182100 VRB06KT P6SM FEW200",
-        "issued": "2026-12-17T19:01:00.000Z",
-        "valid_from": 1797534000,
+        "raw": "TAF KDEN 172057Z 1721/1824 35013KT P6SM FEW110 SCT150 BKN220 FM172210 33017G30KT P6SM FEW100 SCT170 BKN200 FM180300 32012KT P6SM SCT100 FM180800 VRB06KT P6SM FEW100 SCT200 FM181100 19007KT P6SM FEW200 FM182100 VRB06KT P6SM FEW200",
+        "issued": "2026-12-17T20:57:00.000Z",
+        "valid_from": 1797541200,
         "valid_to": 1797638400,
         "thunder": false,
         "snow": false,
@@ -38,8 +45,8 @@
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 18.0,
-        "peak_gust_24h_mph": 20.7,
+        "peak_gust_24h_kt": 34.0,
+        "peak_gust_24h_mph": 39.1,
         "precip_7d_in": 0.15,
         "snow_7d_in": 2.0
       },
@@ -109,8 +116,8 @@
           "windDirection": "SSW"
         }
       ],
-      "checked_at": "2026-12-17T19:56:33.701029Z",
-      "next_check_minutes": 30
+      "checked_at": "2026-12-17T23:25:13.048989Z",
+      "next_check_minutes": 15
     },
     {
       "id": "iad",
@@ -128,20 +135,20 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 171952Z 22008KT 10SM SCT210 06/M06 A3017 RMK AO2 SLP218 T00611056",
-        "observed": "2026-12-17T20:00:00.000Z",
-        "wind_kt": 8.0,
-        "wind_mph": 9.2,
+        "raw": "METAR KIAD 172252Z 14003KT 10SM FEW100 SCT210 02/M04 A3014 RMK AO2 SLP210 T00171044 $",
+        "observed": "2026-12-17T23:00:00.000Z",
+        "wind_kt": 3.0,
+        "wind_mph": 3.5,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 43.0,
+        "temperature_f": 35.1,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 171731Z 1718/1824 17009G17KT P6SM FEW250 FM172200 18004KT P6SM FEW250 FM180800 VRB03KT P6SM SCT080 FM181500 28006KT P6SM FEW080 FM181800 29008G16KT P6SM FEW030 SCT070 FM182200 31008KT P6SM FEW150 SCT200",
-        "issued": "2026-12-17T17:31:00.000Z",
-        "valid_from": 1797530400,
+        "raw": "TAF KIAD 172047Z 1721/1824 22008KT P6SM SCT200 FM172200 18004KT P6SM FEW250 FM180800 VRB03KT P6SM SCT080 FM181500 28006KT P6SM FEW080 FM181800 29008G16KT P6SM FEW030 SCT070 FM182200 31008KT P6SM FEW150 SCT200",
+        "issued": "2026-12-17T20:47:00.000Z",
+        "valid_from": 1797541200,
         "valid_to": 1797638400,
         "thunder": false,
         "snow": false,
@@ -160,7 +167,7 @@
           "temperature": 44,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "6 to 10 mph",
+          "windSpeed": "7 mph",
           "windDirection": "S"
         },
         {
@@ -220,7 +227,7 @@
           "windDirection": "SW"
         }
       ],
-      "checked_at": "2026-12-17T19:56:39.708647Z",
+      "checked_at": "2026-12-17T23:25:22.727916Z",
       "next_check_minutes": 30
     }
   ],
