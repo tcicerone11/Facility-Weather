@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:55:01.363544Z",
+  "generated_at": "2026-12-18T23:20:33.053893Z",
   "facilities": [
     {
       "id": "den",
@@ -17,20 +17,20 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 181853Z 28009KT 10SM FEW090 FEW140 BKN220 08/M15 A3002 RMK AO2 SLP164 T00781150",
-        "observed": "2026-12-18T19:00:00.000Z",
-        "wind_kt": 9.0,
-        "wind_mph": 10.4,
+        "raw": "METAR KDEN 182253Z 26005KT 10SM FEW090 FEW140 BKN220 08/M09 A2998 RMK AO2 SLP152 T00831094",
+        "observed": "2026-12-18T23:00:00.000Z",
+        "wind_kt": 5.0,
+        "wind_mph": 5.8,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 46.0,
+        "temperature_f": 46.9,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 181952Z 1820/1924 28008KT P6SM FEW140 BKN220 FM182100 32006KT P6SM SCT200 FM190000 17006KT P6SM FEW150 SCT200 FM190200 21007KT P6SM FEW140 SCT220 FM191000 22012KT P6SM SCT150 BKN200 FM191600 24010KT P6SM BKN200 FM192000 26009KT P6SM SCT200 TEMPO 1920/1923 27012G20KT",
-        "issued": "2026-12-18T19:52:00.000Z",
-        "valid_from": 1797624000,
+        "raw": "TAF KDEN 182054Z 1821/1924 31011KT P6SM FEW090 FEW140 BKN220 FM190000 17006KT P6SM FEW150 SCT200 FM190200 21007KT P6SM FEW140 SCT220 FM191000 22012KT P6SM SCT150 BKN200 FM191600 24010KT P6SM BKN200 FM192000 26009KT P6SM SCT200 TEMPO 1920/1923 27012G20KT",
+        "issued": "2026-12-18T20:54:00.000Z",
+        "valid_from": 1797627600,
         "valid_to": 1797724800,
         "thunder": false,
         "snow": false,
@@ -109,7 +109,7 @@
           "windDirection": "W"
         }
       ],
-      "checked_at": "2026-12-18T19:55:03.051996Z",
+      "checked_at": "2026-12-18T23:20:34.075415Z",
       "next_check_minutes": 30
     },
     {
@@ -128,20 +128,20 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 181952Z 29012KT 10SM BKN060 BKN250 08/M03 A3001 RMK AO2 SLP164 T00781028",
-        "observed": "2026-12-18T20:00:00.000Z",
-        "wind_kt": 12.0,
-        "wind_mph": 13.8,
+        "raw": "METAR KIAD 182252Z 32009KT 10SM BKN065 OVC250 06/M03 A3004 RMK AO2 SLP175 T00611033",
+        "observed": "2026-12-18T23:00:00.000Z",
+        "wind_kt": 9.0,
+        "wind_mph": 10.4,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 46.0,
+        "temperature_f": 43.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 181735Z 1818/1924 29010G17KT P6SM BKN045 FM182300 32006KT P6SM FEW050 BKN250 FM191700 33008KT P6SM BKN050",
-        "issued": "2026-12-18T17:35:00.000Z",
-        "valid_from": 1797616800,
+        "raw": "TAF KIAD 182059Z 1821/1924 30010KT P6SM BKN050 FM182300 32006KT P6SM FEW050 BKN250 FM191700 33008KT P6SM BKN050",
+        "issued": "2026-12-18T20:59:00.000Z",
+        "valid_from": 1797627600,
         "valid_to": 1797724800,
         "thunder": false,
         "snow": false,
@@ -160,7 +160,7 @@
           "temperature": 50,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Cloudy",
-          "windSpeed": "10 mph",
+          "windSpeed": "8 mph",
           "windDirection": "NW"
         },
         {
@@ -220,7 +220,7 @@
           "windDirection": "NE"
         }
       ],
-      "checked_at": "2026-12-18T19:55:06.629254Z",
+      "checked_at": "2026-12-18T23:20:36.209610Z",
       "next_check_minutes": 30
     }
   ],
