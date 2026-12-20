@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:45:33.713431Z",
+  "generated_at": "2026-12-20T10:27:13.366935Z",
   "facilities": [
     {
       "id": "den",
@@ -17,21 +17,21 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 200353Z 25012KT 10SM BKN220 09/M07 A2990 RMK AO2 SLP091 T00891072",
-        "observed": "2026-12-20T04:00:00.000Z",
-        "wind_kt": 12.0,
-        "wind_mph": 13.8,
+        "raw": "METAR KDEN 200953Z 20011KT 10SM SCT220 07/M09 A2988 RMK AO2 SLP079 T00721094",
+        "observed": "2026-12-20T10:00:00.000Z",
+        "wind_kt": 11.0,
+        "wind_mph": 12.7,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 48.0,
+        "temperature_f": 45.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 200302Z 2003/2106 27010KT P6SM FEW090 SCT140 BKN220 FM200500 21012KT P6SM BKN220 FM202000 17009KT P6SM BKN220 FM210200 21012KT P6SM BKN220",
-        "issued": "2026-12-20T03:02:00.000Z",
-        "valid_from": 1797735600,
-        "valid_to": 1797832800,
+        "raw": "TAF KDEN 200849Z 2009/2112 21012KT P6SM SCT220 FM202000 17009KT P6SM BKN220 FM210200 21012KT P6SM BKN220",
+        "issued": "2026-12-20T08:49:00.000Z",
+        "valid_from": 1797757200,
+        "valid_to": 1797854400,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
@@ -39,39 +39,39 @@
       "alerts": [
         {
           "event": "Fire Weather Watch",
-          "headline": "Fire Weather Watch issued December 19 at 11:33AM MST until December 21 at 6:00PM MST by NWS Denver CO",
+          "headline": "Fire Weather Watch issued December 19 at 10:26PM MST until December 21 at 6:00PM MST by NWS Denver CO",
           "severity": "Severe",
           "urgency": "Future",
-          "expires": "2026-12-20T00:00:00-07:00",
+          "expires": "2026-12-20T15:15:00-07:00",
           "source": "Exact facility location"
         }
       ],
       "metrics": {
-        "peak_gust_24h_kt": 23.0,
-        "peak_gust_24h_mph": 26.5,
-        "precip_7d_in": 0.07,
-        "snow_7d_in": 1.1
+        "peak_gust_24h_kt": 24.0,
+        "peak_gust_24h_mph": 27.6,
+        "precip_7d_in": 0.04,
+        "snow_7d_in": 0.6
       },
       "forecast": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "temperature": 37,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy",
-          "windSpeed": "8 to 12 mph",
-          "windDirection": "SW"
+          "windSpeed": "13 mph",
+          "windDirection": "SSW"
         },
         {
           "name": "Sunday",
-          "temperature": 62,
+          "temperature": 63,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Sunny",
+          "shortForecast": "Mostly Cloudy",
           "windSpeed": "9 to 13 mph",
-          "windDirection": "S"
+          "windDirection": "SSW"
         },
         {
           "name": "Sunday Night",
-          "temperature": 43,
+          "temperature": 41,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Cloudy",
           "windSpeed": "10 to 17 mph",
@@ -79,46 +79,46 @@
         },
         {
           "name": "Monday",
-          "temperature": 64,
+          "temperature": 63,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Sunny",
-          "windSpeed": "16 to 23 mph",
-          "windDirection": "SSW"
+          "shortForecast": "Partly Sunny",
+          "windSpeed": "15 to 22 mph",
+          "windDirection": "SW"
         },
         {
           "name": "Monday Night",
-          "temperature": 24,
+          "temperature": 26,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy then Chance Light Snow",
-          "windSpeed": "12 to 15 mph",
-          "windDirection": "S"
+          "windSpeed": "10 to 14 mph",
+          "windDirection": "E"
         },
         {
           "name": "Tuesday",
-          "temperature": 30,
+          "temperature": 32,
           "temperatureUnit": "F",
           "shortForecast": "Chance Light Snow",
-          "windSpeed": "14 to 20 mph",
-          "windDirection": "N"
+          "windSpeed": "8 to 14 mph",
+          "windDirection": "NNE"
         },
         {
           "name": "Tuesday Night",
           "temperature": 16,
           "temperatureUnit": "F",
-          "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
-          "windSpeed": "8 to 16 mph",
-          "windDirection": "NNW"
+          "shortForecast": "Mostly Cloudy",
+          "windSpeed": "5 to 9 mph",
+          "windDirection": "N"
         },
         {
           "name": "Wednesday",
-          "temperature": 27,
+          "temperature": 25,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Sunny",
-          "windSpeed": "7 to 16 mph",
-          "windDirection": "NW"
+          "windSpeed": "5 to 13 mph",
+          "windDirection": "WNW"
         }
       ],
-      "checked_at": "2026-12-20T04:45:34.596855Z",
+      "checked_at": "2026-12-20T10:27:13.967916Z",
       "next_check_minutes": 30
     },
     {
@@ -137,63 +137,63 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 200352Z 36004KT 10SM SCT050 01/M07 A3006 RMK AO2 SLP181 T00061072",
-        "observed": "2026-12-20T04:00:00.000Z",
-        "wind_kt": 4.0,
-        "wind_mph": 4.6,
+        "raw": "METAR KIAD 200952Z 17003KT 10SM FEW250 M03/M07 A3006 RMK AO2 SLP183 T10331067",
+        "observed": "2026-12-20T10:00:00.000Z",
+        "wind_kt": 3.0,
+        "wind_mph": 3.5,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 33.1,
+        "temperature_f": 26.1,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 200246Z 2003/2106 34006KT P6SM FEW050 FM201200 22006KT P6SM FEW250",
-        "issued": "2026-12-20T02:46:00.000Z",
-        "valid_from": 1797735600,
-        "valid_to": 1797832800,
+        "raw": "TAF KIAD 200904Z 2009/2112 23003KT P6SM SCT120 SCT250 FM201200 21006KT P6SM SCT090 SCT110",
+        "issued": "2026-12-20T09:04:00.000Z",
+        "valid_from": 1797757200,
+        "valid_to": 1797854400,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 12.0,
-        "peak_gust_24h_mph": 13.8,
+        "peak_gust_24h_kt": 15.0,
+        "peak_gust_24h_mph": 17.3,
         "precip_7d_in": 0.0,
         "snow_7d_in": 0.0
       },
       "forecast": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "temperature": 23,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Clear",
-          "windSpeed": "3 mph",
-          "windDirection": "W"
+          "shortForecast": "Partly Cloudy",
+          "windSpeed": "2 mph",
+          "windDirection": "SW"
         },
         {
           "name": "Sunday",
           "temperature": 48,
           "temperatureUnit": "F",
-          "shortForecast": "Sunny",
-          "windSpeed": "2 to 7 mph",
+          "shortForecast": "Mostly Sunny",
+          "windSpeed": "2 to 6 mph",
           "windDirection": "SW"
         },
         {
           "name": "Sunday Night",
-          "temperature": 35,
+          "temperature": 34,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Clear",
+          "shortForecast": "Partly Cloudy",
           "windSpeed": "3 to 7 mph",
           "windDirection": "SW"
         },
         {
           "name": "Monday",
-          "temperature": 54,
+          "temperature": 53,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "2 to 10 mph",
+          "windSpeed": "2 to 9 mph",
           "windDirection": "W"
         },
         {
@@ -209,14 +209,14 @@
           "temperature": 54,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Sunny",
-          "windSpeed": "1 to 7 mph",
+          "windSpeed": "1 to 8 mph",
           "windDirection": "SE"
         },
         {
           "name": "Tuesday Night",
           "temperature": 41,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Cloudy then Slight Chance Light Rain",
+          "shortForecast": "Mostly Cloudy",
           "windSpeed": "6 mph",
           "windDirection": "SE"
         },
@@ -225,11 +225,11 @@
           "temperature": 64,
           "temperatureUnit": "F",
           "shortForecast": "Light Rain",
-          "windSpeed": "5 to 14 mph",
+          "windSpeed": "3 to 16 mph",
           "windDirection": "SE"
         }
       ],
-      "checked_at": "2026-12-20T04:45:35.960047Z",
+      "checked_at": "2026-12-20T10:27:15.253204Z",
       "next_check_minutes": 30
     }
   ],
