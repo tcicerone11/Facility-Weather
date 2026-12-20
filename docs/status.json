@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:01:23.332948Z",
+  "generated_at": "2026-12-20T04:45:33.713431Z",
   "facilities": [
     {
       "id": "den",
@@ -17,20 +17,20 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 192353Z 28009G19KT 10SM FEW090 SCT160 BKN220 13/M07 A2988 RMK AO2 SLP077 ACSL DSNT NW T01281067 10167 20100 58005",
-        "observed": "2026-12-20T00:00:00.000Z",
-        "wind_kt": 9.0,
-        "wind_mph": 10.4,
-        "gust_kt": 19.0,
-        "gust_mph": 21.9,
-        "temperature_f": 55.0,
+        "raw": "METAR KDEN 200353Z 25012KT 10SM BKN220 09/M07 A2990 RMK AO2 SLP091 T00891072",
+        "observed": "2026-12-20T04:00:00.000Z",
+        "wind_kt": 12.0,
+        "wind_mph": 13.8,
+        "gust_kt": null,
+        "gust_mph": null,
+        "temperature_f": 48.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 192336Z 2000/2106 25010KT P6SM FEW090 SCT140 BKN220 FM200500 21012KT P6SM BKN220 FM202000 17009KT P6SM BKN220 FM210200 21012KT P6SM BKN220",
-        "issued": "2026-12-19T23:36:00.000Z",
-        "valid_from": 1797724800,
+        "raw": "TAF KDEN 200302Z 2003/2106 27010KT P6SM FEW090 SCT140 BKN220 FM200500 21012KT P6SM BKN220 FM202000 17009KT P6SM BKN220 FM210200 21012KT P6SM BKN220",
+        "issued": "2026-12-20T03:02:00.000Z",
+        "valid_from": 1797735600,
         "valid_to": 1797832800,
         "thunder": false,
         "snow": false,
@@ -53,14 +53,6 @@
         "snow_7d_in": 1.1
       },
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "temperature": 60,
-          "temperatureUnit": "F",
-          "shortForecast": "Partly Sunny",
-          "windSpeed": "9 to 16 mph",
-          "windDirection": "WSW"
-        },
         {
           "name": "Tonight",
           "temperature": 37,
@@ -116,9 +108,17 @@
           "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
           "windSpeed": "8 to 16 mph",
           "windDirection": "NNW"
+        },
+        {
+          "name": "Wednesday",
+          "temperature": 27,
+          "temperatureUnit": "F",
+          "shortForecast": "Mostly Sunny",
+          "windSpeed": "7 to 16 mph",
+          "windDirection": "NW"
         }
       ],
-      "checked_at": "2026-12-20T00:01:43.043075Z",
+      "checked_at": "2026-12-20T04:45:34.596855Z",
       "next_check_minutes": 30
     },
     {
@@ -137,20 +137,20 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 192352Z 33006KT 10SM OVC050 03/M06 A3007 RMK AO2 SLP184 T00281056 10050 20028 50013",
-        "observed": "2026-12-20T00:00:00.000Z",
-        "wind_kt": 6.0,
-        "wind_mph": 6.9,
+        "raw": "METAR KIAD 200352Z 36004KT 10SM SCT050 01/M07 A3006 RMK AO2 SLP181 T00061072",
+        "observed": "2026-12-20T04:00:00.000Z",
+        "wind_kt": 4.0,
+        "wind_mph": 4.6,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 37.0,
+        "temperature_f": 33.1,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 192327Z 2000/2106 34007KT P6SM OVC050 FM200200 31004KT P6SM FEW050 BKN250 FM201200 22006KT P6SM FEW250",
-        "issued": "2026-12-19T23:27:00.000Z",
-        "valid_from": 1797724800,
+        "raw": "TAF KIAD 200246Z 2003/2106 34006KT P6SM FEW050 FM201200 22006KT P6SM FEW250",
+        "issued": "2026-12-20T02:46:00.000Z",
+        "valid_from": 1797735600,
         "valid_to": 1797832800,
         "thunder": false,
         "snow": false,
@@ -168,9 +168,9 @@
           "name": "Tonight",
           "temperature": 23,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Cloudy",
-          "windSpeed": "2 to 6 mph",
-          "windDirection": "NW"
+          "shortForecast": "Mostly Clear",
+          "windSpeed": "3 mph",
+          "windDirection": "W"
         },
         {
           "name": "Sunday",
@@ -229,7 +229,7 @@
           "windDirection": "SE"
         }
       ],
-      "checked_at": "2026-12-20T00:01:45.285033Z",
+      "checked_at": "2026-12-20T04:45:35.960047Z",
       "next_check_minutes": 30
     }
   ],
