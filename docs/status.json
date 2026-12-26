@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:37:40.926990Z",
+  "generated_at": "2026-12-26T22:25:06.582536Z",
   "facilities": [
     {
       "id": "den",
@@ -17,20 +17,20 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 261753Z 36004KT 10SM FEW080 04/M12 A3031 RMK AO2 SLP261 T00391122 10039 21039 51032",
-        "observed": "2026-12-26T18:00:00.000Z",
-        "wind_kt": 4.0,
-        "wind_mph": 4.6,
+        "raw": "METAR KDEN 262153Z 00000KT 10SM FEW080 FEW220 06/M17 A3031 RMK AO2 SLP257 T00611167",
+        "observed": "2026-12-26T22:00:00.000Z",
+        "wind_kt": 0.0,
+        "wind_mph": 0.0,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 39.0,
+        "temperature_f": 43.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 261730Z 2618/2724 02008KT P6SM SKC TEMPO 2618/2619 36011G18KT FM261900 34012G22KT P6SM SKC FM262200 02010KT P6SM SKC FM270000 13005KT P6SM SKC FM270200 18010KT P6SM SCT180 FM271100 23009KT P6SM BKN200 FM271800 29011KT P6SM BKN200 FM272000 31014G22KT P6SM SCT200",
-        "issued": "2026-12-26T17:30:00.000Z",
-        "valid_from": 1798308000,
+        "raw": "TAF KDEN 262058Z 2621/2724 32008KT P6SM SKC FM262200 03008KT P6SM SKC FM270000 12005KT P6SM SKC FM270200 17008KT P6SM SCT180 FM270500 18012KT P6SM BKN200 FM271100 23009KT P6SM BKN200 FM271800 29011KT P6SM BKN200 FM272000 31014G22KT P6SM SCT200",
+        "issued": "2026-12-26T20:58:00.000Z",
+        "valid_from": 1798318800,
         "valid_to": 1798416000,
         "thunder": false,
         "snow": false,
@@ -38,47 +38,47 @@
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 15.0,
-        "peak_gust_24h_mph": 17.3,
-        "precip_7d_in": 0.0,
+        "peak_gust_24h_kt": 21.0,
+        "peak_gust_24h_mph": 24.2,
+        "precip_7d_in": 0.01,
         "snow_7d_in": 0.0
       },
       "forecast": [
         {
-          "name": "Today",
-          "temperature": 45,
+          "name": "This Afternoon",
+          "temperature": 44,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "5 to 10 mph",
-          "windDirection": "NNW"
+          "windSpeed": "5 to 9 mph",
+          "windDirection": "NNE"
         },
         {
           "name": "Tonight",
           "temperature": 25,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy",
-          "windSpeed": "9 mph",
+          "windSpeed": "7 to 10 mph",
           "windDirection": "S"
         },
         {
           "name": "Sunday",
-          "temperature": 51,
+          "temperature": 52,
           "temperatureUnit": "F",
-          "shortForecast": "Sunny",
+          "shortForecast": "Mostly Sunny",
           "windSpeed": "6 to 15 mph",
-          "windDirection": "W"
+          "windDirection": "WNW"
         },
         {
           "name": "Sunday Night",
-          "temperature": 23,
+          "temperature": 24,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Clear",
-          "windSpeed": "5 to 12 mph",
-          "windDirection": "WSW"
+          "windSpeed": "3 to 13 mph",
+          "windDirection": "W"
         },
         {
           "name": "Monday",
-          "temperature": 48,
+          "temperature": 47,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
           "windSpeed": "3 to 8 mph",
@@ -94,22 +94,22 @@
         },
         {
           "name": "Tuesday",
-          "temperature": 47,
+          "temperature": 46,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Sunny",
+          "shortForecast": "Mostly Sunny",
           "windSpeed": "5 mph",
-          "windDirection": "NW"
+          "windDirection": "W"
         },
         {
           "name": "Tuesday Night",
-          "temperature": 28,
+          "temperature": 29,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy",
-          "windSpeed": "3 to 10 mph",
+          "windSpeed": "3 to 12 mph",
           "windDirection": "WSW"
         }
       ],
-      "checked_at": "2026-12-26T18:37:43.137535Z",
+      "checked_at": "2026-12-26T22:25:10.733324Z",
       "next_check_minutes": 30
     },
     {
@@ -138,23 +138,29 @@
           "title": "High Wind Watch",
           "detail": "High Wind Watch issued December 26 at 12:45PM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
           "action": "Monitor updates and prepare staff or equipment. Source: Exact facility location."
+        },
+        {
+          "level": "watch",
+          "title": "Wet weather may affect operations",
+          "detail": "About 2.1 inches of liquid precipitation is represented in the 7 day outlook.",
+          "action": "Monitor drainage, outdoor work, and access conditions."
         }
       ],
       "metar": {
-        "raw": "METAR KIAD 261752Z 19009KT 10SM FEW100 BKN250 09/M07 A3036 RMK AO2 SLP282 T00891072 10089 21033 58017 $",
-        "observed": "2026-12-26T18:00:00.000Z",
-        "wind_kt": 9.0,
-        "wind_mph": 10.4,
+        "raw": "METAR KIAD 262152Z 19004KT 10SM FEW120 BKN250 08/M06 A3033 RMK AO2 SLP274 T00781061 $",
+        "observed": "2026-12-26T22:00:00.000Z",
+        "wind_kt": 4.0,
+        "wind_mph": 4.6,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 48.0,
+        "temperature_f": 46.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 261738Z 2618/2724 20008KT P6SM SCT150 BKN250 FM270300 19003KT P6SM BKN150 FM271500 16005KT P6SM BKN100 FM272100 08004KT P6SM OVC050",
-        "issued": "2026-12-26T17:38:00.000Z",
-        "valid_from": 1798308000,
+        "raw": "TAF KIAD 262112Z 2621/2724 19010KT P6SM FEW180 BKN250 FM270200 19003KT P6SM BKN150 FM271500 16005KT P6SM BKN100 FM272100 08004KT P6SM OVC050",
+        "issued": "2026-12-26T21:12:00.000Z",
+        "valid_from": 1798318800,
         "valid_to": 1798416000,
         "thunder": false,
         "snow": false,
@@ -181,16 +187,16 @@
       "metrics": {
         "peak_gust_24h_kt": 11.0,
         "peak_gust_24h_mph": 12.7,
-        "precip_7d_in": 1.36,
-        "snow_7d_in": 0.1
+        "precip_7d_in": 2.14,
+        "snow_7d_in": 0.0
       },
       "forecast": [
         {
           "name": "This Afternoon",
-          "temperature": 48,
+          "temperature": 49,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Sunny",
-          "windSpeed": "7 mph",
+          "shortForecast": "Mostly Cloudy",
+          "windSpeed": "6 mph",
           "windDirection": "S"
         },
         {
@@ -205,7 +211,7 @@
           "name": "Sunday",
           "temperature": 46,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Cloudy",
+          "shortForecast": "Cloudy",
           "windSpeed": "0 to 3 mph",
           "windDirection": "SE"
         },
@@ -214,14 +220,14 @@
           "temperature": 36,
           "temperatureUnit": "F",
           "shortForecast": "Rain",
-          "windSpeed": "2 to 23 mph",
+          "windSpeed": "2 to 22 mph",
           "windDirection": "NE"
         },
         {
           "name": "Monday",
           "temperature": 43,
           "temperatureUnit": "F",
-          "shortForecast": "Rain And Snow",
+          "shortForecast": "Rain",
           "windSpeed": "22 to 26 mph",
           "windDirection": "NW"
         },
@@ -229,8 +235,8 @@
           "name": "Monday Night",
           "temperature": 33,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Light Rain then Mostly Clear",
-          "windSpeed": "12 to 21 mph",
+          "shortForecast": "Chance Light Rain then Partly Cloudy",
+          "windSpeed": "13 to 21 mph",
           "windDirection": "NW"
         },
         {
@@ -250,7 +256,7 @@
           "windDirection": "NW"
         }
       ],
-      "checked_at": "2026-12-26T18:37:45.776827Z",
+      "checked_at": "2026-12-26T22:25:13.030517Z",
       "next_check_minutes": 15
     }
   ],
