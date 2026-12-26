@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:52:25.513145Z",
+  "generated_at": "2026-12-26T06:53:00.748204Z",
   "facilities": [
     {
       "id": "den",
@@ -110,7 +110,8 @@
         }
       ],
       "checked_at": "2026-12-26T00:52:26.458562Z",
-      "next_check_minutes": 30
+      "next_check_minutes": 30,
+      "data_error": "502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/taf?ids=KDEN&format=json"
     },
     {
       "id": "iad",
@@ -128,29 +129,29 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 252352Z 25006KT 10SM CLR 03/M09 A3019 RMK AO2 SLP226 T00281094 10050 20022 53031 $",
-        "observed": "2026-12-26T00:00:00.000Z",
-        "wind_kt": 6.0,
-        "wind_mph": 6.9,
+        "raw": "METAR KIAD 260552Z 18007KT 10SM CLR M02/M07 A3031 RMK AO2 SLP265 T10171067 10028 21022 51020 $",
+        "observed": "2026-12-26T06:00:00.000Z",
+        "wind_kt": 7.0,
+        "wind_mph": 8.1,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 37.0,
+        "temperature_f": 28.9,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 252336Z 2600/2706 24005KT P6SM SKC FM261600 19008KT P6SM BKN250 FM270200 20003KT P6SM SCT250",
-        "issued": "2026-12-25T23:36:00.000Z",
-        "valid_from": 1798243200,
-        "valid_to": 1798351200,
+        "raw": "TAF KIAD 260547Z 2606/2712 19003KT P6SM SKC FM261600 19008KT P6SM BKN250 FM270200 20003KT P6SM SCT250",
+        "issued": "2026-12-26T05:47:00.000Z",
+        "valid_from": 1798264800,
+        "valid_to": 1798372800,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 29.0,
-        "peak_gust_24h_mph": 33.4,
+        "peak_gust_24h_kt": 11.0,
+        "peak_gust_24h_mph": 12.7,
         "precip_7d_in": 1.88,
         "snow_7d_in": 1.4
       },
@@ -160,7 +161,7 @@
           "temperature": 24,
           "temperatureUnit": "F",
           "shortForecast": "Clear",
-          "windSpeed": "6 mph",
+          "windSpeed": "5 mph",
           "windDirection": "SW"
         },
         {
@@ -220,7 +221,7 @@
           "windDirection": "NW"
         }
       ],
-      "checked_at": "2026-12-26T00:52:28.403230Z",
+      "checked_at": "2026-12-26T06:53:04.156598Z",
       "next_check_minutes": 30
     }
   ],
