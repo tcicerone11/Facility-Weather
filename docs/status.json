@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:45:41.294480Z",
+  "generated_at": "2026-12-28T10:27:09.359265Z",
   "facilities": [
     {
       "id": "den",
@@ -17,40 +17,40 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 280153Z 33008KT 10SM CLR 02/M13 A3021 RMK AO2 SLP231 T00221133",
-        "observed": "2026-12-28T02:00:00.000Z",
-        "wind_kt": 8.0,
-        "wind_mph": 9.2,
+        "raw": "METAR KDEN 280953Z 18005KT 10SM CLR M04/M14 A3026 RMK AO2 SLP249 T10391139",
+        "observed": "2026-12-28T10:00:00.000Z",
+        "wind_kt": 5.0,
+        "wind_mph": 5.8,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 36.0,
+        "temperature_f": 25.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 280049Z 2801/2906 30015G25KT P6SM FEW120 SCT200 FM280200 33008KT P6SM FEW120 SCT200 FM280600 VRB06KT P6SM SKC FM280800 20008KT P6SM SKC FM281900 14006KT P6SM FEW200 FM282100 11007KT P6SM SCT200 FM290100 15007KT P6SM SCT200 FM290400 19008KT P6SM SCT200",
-        "issued": "2026-12-28T00:49:00.000Z",
-        "valid_from": 1798419600,
-        "valid_to": 1798524000,
+        "raw": "TAF KDEN 280904Z 2809/2912 19008KT P6SM SKC FM281900 14006KT P6SM FEW220 FM282100 11007KT P6SM FEW220 FM290100 15007KT P6SM FEW250 FM290400 20008KT P6SM SCT250",
+        "issued": "2026-12-28T09:04:00.000Z",
+        "valid_from": 1798448400,
+        "valid_to": 1798545600,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 24.0,
-        "peak_gust_24h_mph": 27.6,
-        "precip_7d_in": 0.63,
-        "snow_7d_in": 3.0
+        "peak_gust_24h_kt": 21.0,
+        "peak_gust_24h_mph": 24.2,
+        "precip_7d_in": 0.51,
+        "snow_7d_in": 2.1
       },
       "forecast": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "temperature": 23,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Clear",
-          "windSpeed": "6 to 13 mph",
-          "windDirection": "WNW"
+          "shortForecast": "Clear",
+          "windSpeed": "7 mph",
+          "windDirection": "SW"
         },
         {
           "name": "Monday",
@@ -62,23 +62,23 @@
         },
         {
           "name": "Monday Night",
-          "temperature": 25,
+          "temperature": 24,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Cloudy",
+          "shortForecast": "Partly Cloudy",
           "windSpeed": "7 mph",
-          "windDirection": "S"
+          "windDirection": "SSW"
         },
         {
           "name": "Tuesday",
-          "temperature": 45,
+          "temperature": 44,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Sunny",
-          "windSpeed": "3 mph",
-          "windDirection": "W"
+          "shortForecast": "Mostly Cloudy",
+          "windSpeed": "2 to 6 mph",
+          "windDirection": "WNW"
         },
         {
           "name": "Tuesday Night",
-          "temperature": 27,
+          "temperature": 24,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Clear",
           "windSpeed": "3 to 8 mph",
@@ -86,30 +86,30 @@
         },
         {
           "name": "Wednesday",
-          "temperature": 54,
+          "temperature": 53,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "3 to 10 mph",
+          "windSpeed": "5 to 9 mph",
           "windDirection": "S"
         },
         {
           "name": "Wednesday Night",
-          "temperature": 33,
+          "temperature": 31,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy",
-          "windSpeed": "6 to 10 mph",
-          "windDirection": "S"
+          "windSpeed": "5 to 8 mph",
+          "windDirection": "SSW"
         },
         {
           "name": "Thursday",
-          "temperature": 58,
+          "temperature": 56,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Sunny",
-          "windSpeed": "3 to 10 mph",
-          "windDirection": "SSE"
+          "windSpeed": "3 to 8 mph",
+          "windDirection": "WSW"
         }
       ],
-      "checked_at": "2026-12-28T02:45:47.896611Z",
+      "checked_at": "2026-12-28T10:27:10.958716Z",
       "next_check_minutes": 30
     },
     {
@@ -130,13 +130,13 @@
         {
           "level": "watch",
           "title": "Flood Watch",
-          "detail": "Flood Watch issued December 27 at 9:05PM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+          "detail": "Flood Watch issued December 28 at 1:54AM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
           "action": "Monitor updates and prepare staff or equipment. Source: Exact facility location."
         },
         {
           "level": "watch",
           "title": "Wind Advisory",
-          "detail": "Wind Advisory issued December 27 at 7:03PM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
+          "detail": "Wind Advisory issued December 28 at 1:11AM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
           "action": "Monitor updates and prepare staff or equipment. Source: Exact facility location."
         },
         {
@@ -147,21 +147,21 @@
         }
       ],
       "metar": {
-        "raw": "METAR KIAD 280152Z 32008KT 10SM BKN044 OVC080 04/02 A3011 RMK AO2 SLP198 T00390017 $",
-        "observed": "2026-12-28T02:00:00.000Z",
-        "wind_kt": 8.0,
-        "wind_mph": 9.2,
-        "gust_kt": null,
-        "gust_mph": null,
-        "temperature_f": 39.0,
-        "visibility_sm": 10.0,
-        "flight_category": "VFR"
+        "raw": "SPECI KIAD 281003Z 35021G31KT 4SM +RA BR BKN009 OVC010 04/03 A2973 RMK AO2 PK WND 36031/0958 P0003 T00440028 $",
+        "observed": "2026-12-28T10:03:00.000Z",
+        "wind_kt": 21.0,
+        "wind_mph": 24.2,
+        "gust_kt": 31.0,
+        "gust_mph": 35.7,
+        "temperature_f": 39.9,
+        "visibility_sm": 4.0,
+        "flight_category": "IFR"
       },
       "taf": {
-        "raw": "TAF KIAD 272340Z 2800/2906 03006KT P6SM SCT050 OVC080 FM280400 36008G17KT 6SM -RA BR SCT015 OVC050 FM280600 36013G22KT 3SM RA BR SCT008 OVC015 PROB30 2806/2809 1SM RASN BR BKN008 FM280900 35017G30KT 2SM RA OVC008 FM281200 33022G35KT 2SM RA OVC008 WS020/02050KT FM281500 33028G43KT 3SM RA BR OVC008 FM282100 33022G35KT 4SM -RA BR OVC010 FM290300 32015G25KT P6SM OVC015",
-        "issued": "2026-12-27T23:40:00.000Z",
-        "valid_from": 1798416000,
-        "valid_to": 1798524000,
+        "raw": "TAF KIAD 280825Z 2808/2912 36015G22KT 5SM RA BR BKN008 OVC035 FM280900 35017G30KT 2SM RA OVC008 FM281200 33022G35KT 2SM RA OVC008 WS020/02050KT FM281500 33028G43KT 3SM RA BR OVC008 FM282100 33022G35KT 4SM -RA BR OVC010 FM290300 32015G25KT P6SM OVC015 FM290900 30012G22KT P6SM OVC035",
+        "issued": "2026-12-28T08:25:00.000Z",
+        "valid_from": 1798444800,
+        "valid_to": 1798545600,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
@@ -169,39 +169,39 @@
       "alerts": [
         {
           "event": "Flood Watch",
-          "headline": "Flood Watch issued December 27 at 9:05PM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+          "headline": "Flood Watch issued December 28 at 1:54AM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
           "severity": "Severe",
           "urgency": "Future",
-          "expires": "2026-12-28T05:15:00-05:00",
+          "expires": "2026-12-28T10:00:00-05:00",
           "source": "Exact facility location"
         },
         {
           "event": "Wind Advisory",
-          "headline": "Wind Advisory issued December 27 at 7:03PM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
+          "headline": "Wind Advisory issued December 28 at 1:11AM EST until December 28 at 6:00PM EST by NWS Baltimore MD/Washington DC",
           "severity": "Moderate",
           "urgency": "Expected",
-          "expires": "2026-12-28T03:15:00-05:00",
+          "expires": "2026-12-28T09:15:00-05:00",
           "source": "Exact facility location"
         }
       ],
       "metrics": {
         "peak_gust_24h_kt": 47.0,
         "peak_gust_24h_mph": 54.1,
-        "precip_7d_in": 1.78,
+        "precip_7d_in": 1.8,
         "snow_7d_in": 0.0
       },
       "forecast": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "temperature": 36,
           "temperatureUnit": "F",
           "shortForecast": "Rain",
-          "windSpeed": "6 to 25 mph",
+          "windSpeed": "25 mph",
           "windDirection": "N"
         },
         {
           "name": "Monday",
-          "temperature": 45,
+          "temperature": 46,
           "temperatureUnit": "F",
           "shortForecast": "Rain",
           "windSpeed": "23 to 30 mph",
@@ -209,31 +209,31 @@
         },
         {
           "name": "Monday Night",
-          "temperature": 35,
+          "temperature": 37,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Light Rain then Partly Cloudy",
+          "shortForecast": "Light Rain Likely then Mostly Cloudy",
           "windSpeed": "13 to 22 mph",
           "windDirection": "NW"
         },
         {
           "name": "Tuesday",
-          "temperature": 49,
+          "temperature": 48,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Sunny",
-          "windSpeed": "8 to 12 mph",
+          "windSpeed": "6 to 12 mph",
           "windDirection": "NW"
         },
         {
           "name": "Tuesday Night",
-          "temperature": 32,
+          "temperature": 34,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Cloudy",
-          "windSpeed": "8 to 12 mph",
+          "shortForecast": "Chance Light Rain",
+          "windSpeed": "6 to 12 mph",
           "windDirection": "NW"
         },
         {
           "name": "Wednesday",
-          "temperature": 48,
+          "temperature": 47,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
           "windSpeed": "10 to 14 mph",
@@ -241,22 +241,22 @@
         },
         {
           "name": "Wednesday Night",
-          "temperature": 28,
+          "temperature": 29,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Clear",
-          "windSpeed": "3 to 9 mph",
+          "windSpeed": "5 to 10 mph",
           "windDirection": "NW"
         },
         {
           "name": "Thursday",
-          "temperature": 50,
+          "temperature": 49,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "5 mph",
-          "windDirection": "W"
+          "windSpeed": "3 mph",
+          "windDirection": "NW"
         }
       ],
-      "checked_at": "2026-12-28T02:45:49.599453Z",
+      "checked_at": "2026-12-28T10:27:14.228567Z",
       "next_check_minutes": 5
     }
   ],
