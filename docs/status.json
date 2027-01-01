@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:42:24.848313Z",
+  "generated_at": "2027-01-01T18:33:54.869430Z",
   "facilities": [
     {
       "id": "den",
@@ -17,41 +17,33 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KDEN 010953Z 00000KT 10SM FEW220 M02/M09 A2992 RMK AO2 SLP115 T10171089",
-        "observed": "2027-01-01T10:00:00.000Z",
-        "wind_kt": 0.0,
-        "wind_mph": 0.0,
+        "raw": "METAR KDEN 011753Z 21007KT 10SM SCT150 BKN220 13/M11 A2999 RMK AO2 SLP133 T01281111 10128 21039 50010",
+        "observed": "2027-01-01T18:00:00.000Z",
+        "wind_kt": 7.0,
+        "wind_mph": 8.1,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 28.9,
+        "temperature_f": 55.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KDEN 011000Z 0110/0212 18007KT P6SM SCT220 FM011500 VRB06KT P6SM BKN220 FM012000 06008KT P6SM BKN220 FM020100 VRB06KT P6SM SCT220 FM020300 20008KT P6SM FEW220",
-        "issued": "2027-01-01T10:00:00.000Z",
-        "valid_from": 1798797600,
-        "valid_to": 1798891200,
+        "raw": "TAF KDEN 011737Z 0118/0224 VRB06KT P6SM FEW150 BKN220 FM012100 07008KT P6SM BKN220 FM020100 VRB06KT P6SM SCT220 FM020400 20009KT P6SM FEW220 FM021100 19014KT P6SM FEW220 FM021800 19014G25KT P6SM SCT120 BKN140 TEMPO 0222/0224 19020G25KT",
+        "issued": "2027-01-01T17:37:00.000Z",
+        "valid_from": 1798826400,
+        "valid_to": 1798934400,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 13.0,
-        "peak_gust_24h_mph": 15.0,
+        "peak_gust_24h_kt": 18.0,
+        "peak_gust_24h_mph": 20.7,
         "precip_7d_in": 0.01,
         "snow_7d_in": 0.0
       },
       "forecast": [
-        {
-          "name": "Overnight",
-          "temperature": 33,
-          "temperatureUnit": "F",
-          "shortForecast": "Partly Cloudy",
-          "windSpeed": "6 to 10 mph",
-          "windDirection": "SSW"
-        },
         {
           "name": "New Year's Day",
           "temperature": 60,
@@ -61,7 +53,7 @@
           "windDirection": "ESE"
         },
         {
-          "name": "Friday Night",
+          "name": "Tonight",
           "temperature": 33,
           "temperatureUnit": "F",
           "shortForecast": "Partly Cloudy",
@@ -107,9 +99,17 @@
           "shortForecast": "Mostly Sunny",
           "windSpeed": "7 to 12 mph",
           "windDirection": "WSW"
+        },
+        {
+          "name": "Monday Night",
+          "temperature": 27,
+          "temperatureUnit": "F",
+          "shortForecast": "Partly Cloudy",
+          "windSpeed": "10 mph",
+          "windDirection": "SW"
         }
       ],
-      "checked_at": "2027-01-01T10:42:26.185828Z",
+      "checked_at": "2027-01-01T18:34:01.236761Z",
       "next_check_minutes": 30
     },
     {
@@ -128,71 +128,63 @@
       },
       "reasons": [],
       "metar": {
-        "raw": "METAR KIAD 010952Z 00000KT 10SM CLR M04/M06 A3025 RMK AO2 SLP247 I1000 T10441056 $",
-        "observed": "2027-01-01T10:00:00.000Z",
-        "wind_kt": 0.0,
-        "wind_mph": 0.0,
+        "raw": "METAR KIAD 011752Z 19006KT 10SM FEW110 SCT250 08/M05 A3019 RMK AO2 SLP226 I6000 T00781050 10078 21050 58025 $",
+        "observed": "2027-01-01T18:00:00.000Z",
+        "wind_kt": 6.0,
+        "wind_mph": 6.9,
         "gust_kt": null,
         "gust_mph": null,
-        "temperature_f": 24.1,
+        "temperature_f": 46.0,
         "visibility_sm": 10.0,
         "flight_category": "VFR"
       },
       "taf": {
-        "raw": "TAF KIAD 010900Z 0109/0212 00000KT P6SM FEW120 FM011500 20004KT P6SM FEW100 FEW250 FM020900 32007KT P6SM BKN025 PROB30 0209/0212 6SM -SHRA",
-        "issued": "2027-01-01T09:00:00.000Z",
-        "valid_from": 1798794000,
-        "valid_to": 1798891200,
+        "raw": "TAF KIAD 011733Z 0118/0224 20006KT P6SM FEW100 FM020900 32007KT P6SM BKN025 PROB30 0209/0213 6SM -SHRA FM021400 33012G22KT P6SM BKN030",
+        "issued": "2027-01-01T17:33:00.000Z",
+        "valid_from": 1798826400,
+        "valid_to": 1798934400,
         "thunder": false,
         "snow": false,
         "freezing_precip": false
       },
       "alerts": [],
       "metrics": {
-        "peak_gust_24h_kt": 8.0,
-        "peak_gust_24h_mph": 9.2,
+        "peak_gust_24h_kt": 22.0,
+        "peak_gust_24h_mph": 25.3,
         "precip_7d_in": 0.0,
         "snow_7d_in": 0.0
       },
       "forecast": [
         {
-          "name": "Overnight",
-          "temperature": 21,
-          "temperatureUnit": "F",
-          "shortForecast": "Partly Cloudy",
-          "windSpeed": "0 mph",
-          "windDirection": ""
-        },
-        {
           "name": "New Year's Day",
           "temperature": 47,
           "temperatureUnit": "F",
           "shortForecast": "Mostly Sunny",
-          "windSpeed": "0 to 3 mph",
+          "windSpeed": "3 mph",
           "windDirection": "S"
         },
         {
-          "name": "Friday Night",
-          "temperature": 34,
+          "name": "Tonight",
+          "temperature": 35,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Cloudy then Chance Light Rain",
-          "windSpeed": "0 to 3 mph",
+          "shortForecast": "Mostly Cloudy then Slight Chance Rain And Snow",
+          "windSpeed": "0 to 5 mph",
           "windDirection": "SW"
         },
         {
           "name": "Saturday",
           "temperature": 45,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Light Rain then Partly Sunny",
-          "windSpeed": "5 to 14 mph",
+          "shortForecast": "Mostly Cloudy",
+          "windSpeed": "7 to 15 mph",
           "windDirection": "NW"
         },
         {
           "name": "Saturday Night",
           "temperature": 26,
           "temperatureUnit": "F",
-          "shortForecast": "Partly Cloudy",
-          "windSpeed": "8 mph",
+          "shortForecast": "Mostly Clear",
+          "windSpeed": "6 to 10 mph",
           "windDirection": "N"
         },
         {
@@ -200,7 +192,7 @@
           "temperature": 43,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "5 to 8 mph",
+          "windSpeed": "8 mph",
           "windDirection": "N"
         },
         {
@@ -216,11 +208,19 @@
           "temperature": 46,
           "temperatureUnit": "F",
           "shortForecast": "Sunny",
-          "windSpeed": "2 mph",
+          "windSpeed": "3 mph",
+          "windDirection": "N"
+        },
+        {
+          "name": "Monday Night",
+          "temperature": 26,
+          "temperatureUnit": "F",
+          "shortForecast": "Mostly Clear",
+          "windSpeed": "1 mph",
           "windDirection": "N"
         }
       ],
-      "checked_at": "2027-01-01T10:42:27.388562Z",
+      "checked_at": "2027-01-01T18:34:12.367828Z",
       "next_check_minutes": 30
     }
   ],
